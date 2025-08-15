@@ -1,0 +1,36 @@
+import { bgDark, bgLight } from "../../utils/images";
+export const themeDark = {
+  bodyBgImg: bgDark,
+  textColor: "var(--neutral-100)",
+  switchBgColor: "var(--neutral-700)",
+  textAreaBgColor: "var(--neutral-800)",
+  textAreaBgColorHover: "var(--neutral-700)",
+  textAreaBorderColor: "var(--neutral-700)",
+  textAreaBorderColorHover: "var(--neutral-600)",
+  textAreaBorderColorFocus: "var(--purple-500)",
+  textAreaTextColor: "var(--neutral-200)",
+  progressBarBgColor: "var(--neutral-800)",
+  checkboxBorderColor: "var(--neutral-200)",
+  checkboxBgColor: "var(--purple-400)",
+  checkboxBorderColorHover: "var(--neutral-000)",
+  checkboxBgColorHover: "var(--purple-500)",
+  errorColor: "var(--orange-500)",
+};
+
+export const themeLight = {
+  bodyBgImg: bgLight,
+  textColor: "var(--neutral-900)",
+  switchBgColor: "var(--neutral-100)",
+  textAreaBgColor: "var(--neutral-100)",
+  textAreaBgColorHover: "var(--neutral-200)",
+  textAreaBorderColorHover: "var(--neutral-200)",
+  textAreaBorderColor: "var(--neutral-200)",
+  textAreaBorderColorFocus: "var(--purple-500)",
+  textAreaTextColor: "var(--neutral-700)",
+  progressBarBgColor: "var(--neutral-100)",
+  checkboxBorderColor: "var(--neutral-900)",
+  checkboxBgColor: "var(--purple-400)",
+  checkboxBorderColorHover: "var(--neutral-600)",
+  checkboxBgColorHover: "var(--purple-500)",
+  errorColor: "var(--orange-800)",
+};

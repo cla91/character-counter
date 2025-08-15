@@ -1,0 +1,11 @@
+export { default as bgDark } from "./../assets/images/bg-dark-theme.png";
+export { default as bgLight } from "./../assets/images/bg-light-theme.png";
+export { default as iconCheck } from "./../assets/images/icon-check.svg";
+export { default as iconInfo } from "./../assets/images/icon-info.svg";
+export { default as iconMoon } from "./../assets/images/icon-moon.svg";
+export { default as iconSun } from "./../assets/images/icon-sun.svg";
+export { default as logoDark } from "./../assets/images/logo-dark-theme.svg";
+export { default as logoLight } from "./../assets/images/logo-light-theme.svg";
+export { default as patternChara } from "./../assets/images/pattern-character-count.svg";
+export { default as patternSentence } from "./../assets/images/pattern-sentence-count.svg";
+export { default as patternWord } from "./../assets/images/pattern-word-count.svg";
