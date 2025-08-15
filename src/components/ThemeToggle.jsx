@@ -1,6 +1,6 @@
 import { iconMoon, iconSun } from "../utils/images";
 import { setThemeToLocal } from "../utils/handleTheme";
-import { use, useEffect } from "react";
+import { useEffect } from "react";
 import { StyledThemeToggle } from "./styles/ThemeToggle.styled";
 
 export default function ThemeToggle({ theme, setTheme }) {

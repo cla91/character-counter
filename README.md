@@ -32,12 +32,13 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
+![](./Screenshot-mobile.png)
+![](./Screenshot-mobile-error.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Solution URL](https://www.frontendmentor.io/solutions/usereducer-usememo-styled-component-with-a-bit-of-animation-v4dmFBm9Bx)
+- Live Site URL: [Live site URL](https://cla91-character-counter.netlify.app/)
 
 ## My process
 

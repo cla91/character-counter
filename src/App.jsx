@@ -14,7 +14,7 @@ function App() {
   const [theme, setTheme] = useState(getInitialTheme());
 
   useEffect(() => {
-    if (!getThemeFromLocal) {
+    if (!getThemeFromLocal()) {
       setThemeToLocal(getInitialTheme());
     }
   }, []);
